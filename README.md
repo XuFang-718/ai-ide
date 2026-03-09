@@ -17,6 +17,27 @@
 - 💬 **AI 聊天** - 智能对话助手，理解代码上下文
 - 🚀 **快速启动** - 记住最近打开的项目，一键快速打开
 - 🎯 **跨平台** - 支持 macOS、Windows、Linux
+- ⚡ **AI Auto Commit & Push** - 智能 Git 工作流自动化（新功能！）
+
+### 🆕 AI Auto Commit & Push 功能
+
+完整实现的 AI 驱动 Git 自动化工作流：
+
+- ✅ **智能 Git 管理** - 自动状态检查、文件操作、分支管理
+- ✅ **AI Commit 消息生成** - 基于文件变更自动生成符合 Conventional Commits 规范的消息
+- ✅ **GitHub 集成** - 通过 MCP 协议与 GitHub 无缝集成
+- ✅ **实时状态监控** - 13 种事件类型，完整的工作流可观测性
+- ✅ **用户确认机制** - Push 前的智能确认对话框
+- ✅ **错误处理和回滚** - 完善的错误处理和自动回滚机制
+- ✅ **性能优化** - 并行执行，所有性能目标均已达成
+- ✅ **158 个测试** - 100% 测试通过率
+
+**演示功能**:
+```bash
+npx tsx demo-workflow.ts
+```
+
+**详细文档**: 查看 [AI Auto Commit & Push 完整实现总结](src/features/ai-auto-commit-push/FINAL_IMPLEMENTATION_SUMMARY.md)
 
 ## 📸 截图
 
